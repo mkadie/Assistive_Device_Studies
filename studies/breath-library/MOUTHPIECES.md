@@ -4,7 +4,7 @@
 tested. An infection-control professional has not read it, and must before anyone puts a recycled part in their mouth.*
 
 > **Decided by the author, 2026-12-25: the mouthpiece is a souvenir.** Each visitor keeps theirs, shaped like a chicken or a pig (*"I kissed a
-> pig and made it talk"*). Nobody recycles or moulds anything at the exhibit. The first [test design](https://github.com/mkadie/LowCostAirIsolator/pull/3) moves the membrane into the
+> pig and made it talk"*). Nobody recycles or moulds anything at the exhibit. The first [test design](https://github.com/mkadie/SipNPuff/pull/8) moves the membrane into the
 > mouthpiece, as suggested below, and costs about $0.65 each. What follows is the investigation that led there.
 
 ## The idea

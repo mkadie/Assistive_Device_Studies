@@ -66,6 +66,15 @@ away once the device has learned the person. If simple settings do as well as gr
 * A squeeze is not a puff. The [Breath Library](../breath-library/README.md) needs its own numbers.
 * 100 people give any percentage to within about 10 points either way. Enough to see large groups, not rare ones.
 
+## Where to start
+
+**With rubber chickens at Challenger Memorial** *(the author, 2026-12-25; not yet agreed with them)*. **The first visits are for playing
+only: nothing is recorded.** They show whether people enjoy it and whether the chicken works for them. Who comes, their ages, and who may
+say yes for them decide what the ethics board must be asked. If people there find squeezing hard, this is closer to stage 3 than to stage 2,
+and that is the more useful study.
+
+The plan is [up for discussion in mid-January 2027](https://github.com/mkadie/SipNPuff/pull/8), in the Sip-N-Puff repository.
+
 ## Stages
 
 | | who | how many | what it settles |
@@ -128,5 +137,6 @@ Squeeze each chicken with the same weight, five times, and write down the pressu
 
 ## History
 
+* 2026-12-25, later: Challenger Memorial proposed as the first place, starting with play.
 * 2026-12-25: first draft. The author's idea: 10 to 30 seconds of squeezing before TRuCC, opt-in, to find classes of users,
   speed up first set-up, and track ability over time.

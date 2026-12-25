@@ -43,7 +43,7 @@ drops it in a bin.
   shared; replace per user*.
 * "Food safe" is about eating from it once, not about passing it from mouth to mouth.
 
-**Chosen (the author, 2026-12-25): the mouthpiece is a souvenir.** Each person gets a printed [chicken or pig](https://github.com/mkadie/LowCostAirIsolator/pull/3) and a new finger
+**Chosen (the author, 2026-12-25): the mouthpiece is a souvenir.** Each person gets a printed [chicken or pig](https://github.com/mkadie/SipNPuff/pull/8) and a new finger
 cot, puts the cot on themselves, and takes the animal home. About **$0.65** each. The holder never meets breath and is wiped between
 people. *Designed, not yet printed.* The options it was weighed against:
 
@@ -75,6 +75,8 @@ puff with a bulb, not a mouth.
 | Souvenir mouthpieces for 50 people | about $35, and 20% spare; one day of printing |
 | Staff | two people, half an hour a person: 50 hours for 50 people, and preparation |
 | Ethics review, infection-control advice | not known: ask |
+
+**At table showings**, "Kiss a Pig" may come first as play, with nothing recorded.
 
 ## Stages
 
