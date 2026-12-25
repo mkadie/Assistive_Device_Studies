@@ -52,6 +52,10 @@ drops it in a bin.
 | **3. Bought mouthpiece with a filter** | a disposable made for breathing tests, then our tube | about $0.50 to $2 each |
 | **4. Collected, disinfected, used again** | the cinema way. Needs parts that are **smooth and solid** (moulded, or a certified resin), a proven method, records, and an infection-control professional's approval | to work out. Probably only pays with hundreds of people |
 
+**Less waste, and an exhibit:** could used mouthpieces be recycled in front of visitors? See
+[Mouthpieces without the waste](MOUTHPIECES.md). Its first suggestion, moving the membrane into the mouthpiece, would make
+option 2 much cheaper.
+
 **A quick connector** belongs on the clean side, between the back shell and the sensor's tube, so that staff never touch the
 mouth side and a change takes seconds.
 
@@ -89,6 +93,7 @@ where it came from, and must not pretend that the first fifty people stand for e
 
 ## History
 
+* 2026-12-25, later: recycling mouthpieces investigated, in [MOUTHPIECES.md](MOUTHPIECES.md).
 * 2026-12-25: first draft. The author's idea: a knowledge base for the Sip-N-Puff with straws, using the isolators in a
   controlled place; play, mouse by breath only, gaze and motion sensor; isolators given out clean with a new membrane and a quick
   connector, and collected like 3D glasses. The cleaning part was changed for the reasons above, for the author to review.
