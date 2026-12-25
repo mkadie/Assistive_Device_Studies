@@ -1,0 +1,13 @@
+# Participant data never goes in this public repository. See RULES.md.
+data/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.xlsx
+*.npz
+*.npy
+*.parquet
+*.wav
+*.mp4
+__pycache__/
