@@ -43,7 +43,11 @@ drops it in a bin.
   shared; replace per user*.
 * "Food safe" is about eating from it once, not about passing it from mouth to mouth.
 
-**So everything on the mouth side of the membrane belongs to one person:**
+**Chosen (the author, 2026-12-25): the mouthpiece is a souvenir.** Each person gets a printed [chicken or pig](https://github.com/mkadie/LowCostAirIsolator/pull/3) and a new finger
+cot, puts the cot on themselves, and takes the animal home. About **$0.65** each. The holder never meets breath and is wiped between
+people. *Designed, not yet printed.* The options it was weighed against:
+
+**Everything on the mouth side of the membrane belongs to one person:**
 
 | | what happens | parts per person |
 |---|---|---|
@@ -68,7 +72,7 @@ puff with a bulb, not a mouth.
 |---|---|
 | Sip-N-Puff | $21 to $45; with motion sensor and screen $56 to $95 (its own estimates) |
 | Eye tracker, for part C | see [its study](../eye-tracking/README.md#hardware-and-cost) |
-| Isolators for 50 people, option 1 | about $105, and 20% spare |
+| Souvenir mouthpieces for 50 people | about $35, and 20% spare; one day of printing |
 | Staff | two people, half an hour a person: 50 hours for 50 people, and preparation |
 | Ethics review, infection-control advice | not known: ask |
 
@@ -93,6 +97,7 @@ where it came from, and must not pretend that the first fifty people stand for e
 
 ## History
 
+* 2026-12-25, later: the souvenir mouthpiece chosen.
 * 2026-12-25, later: recycling mouthpieces investigated, in [MOUTHPIECES.md](MOUTHPIECES.md).
 * 2026-12-25: first draft. The author's idea: a knowledge base for the Sip-N-Puff with straws, using the isolators in a
   controlled place; play, mouse by breath only, gaze and motion sensor; isolators given out clean with a new membrane and a quick

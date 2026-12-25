@@ -3,6 +3,10 @@
 *An investigation for the [Breath Library](README.md), 2026-12-25. Reading and arithmetic only: nothing here has been built or
 tested. An infection-control professional has not read it, and must before anyone puts a recycled part in their mouth.*
 
+> **Decided by the author, 2026-12-25: the mouthpiece is a souvenir.** Each visitor keeps theirs, shaped like a chicken or a pig (*"I kissed a
+> pig and made it talk"*). Nobody recycles or moulds anything at the exhibit. The first [test design](https://github.com/mkadie/LowCostAirIsolator/pull/3) moves the membrane into the
+> mouthpiece, as suggested below, and costs about $0.65 each. What follows is the investigation that led there.
+
 ## The idea
 
 After a visitor has tried breath control, the membrane is thrown away, and the mouthpiece is chopped, melted and moulded into a new
@@ -153,6 +157,7 @@ knowledge.
 
 ## History
 
+* 2026-12-25, later: the author chose the take-home souvenir and dropped the moulding show. A chicken and a pig were designed.
 * 2026-12-25: first draft. The author's idea: recycle the mouthpiece on a small injection moulding machine as part of an interactive
   exhibit, membrane thrown away, the rest in a basket for cleaning. The order was changed (sterilise before chopping) and a
   first loop without mouth contact added, for the author to review.
